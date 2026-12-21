@@ -91,7 +91,7 @@ function drawScene1(t,now){
   x.globalAlpha=fade*appear;
   if(op>.5){x.drawImage(envOpen,-300,-190-(envOpen.height-50)*0,600,envOpen.height);x.save();x.translate(0,-190);x.scale(1,ang);x.drawImage(flap,-300,0);x.restore()}
   if(rise>0){const py=-150-rise*230;x.save();x.beginPath();x.rect(-300,-700,600,890);x.clip();x.fillStyle='#f6ecd9';x.fillRect(-235,py,470,320);x.fillStyle='#5a1a26';x.textAlign='center';
-   [["My Zofia,",52],["words are small,",36],["so here is a rose",42],["that never fades. ♥",42]].forEach(([s,f],i)=>{x.globalAlpha=fade*seg(t,4.9+i*.45,5.6+i*.45);x.font=`italic ${f}px Georgia`;x.fillText(s,0,py+75+i*66)});x.restore();x.globalAlpha=fade}
+   [["My Baby,",52],["words are small,",36],["so here is a rose",42],["that never fades. ♥",42]].forEach(([s,f],i)=>{x.globalAlpha=fade*seg(t,4.9+i*.45,5.6+i*.45);x.font=`italic ${f}px Georgia`;x.fillText(s,0,py+75+i*66)});x.restore();x.globalAlpha=fade}
   if(op>0){x.save();x.beginPath();x.moveTo(-300,-190);x.lineTo(0,30);x.lineTo(300,-190);x.lineTo(300,190);x.lineTo(-300,190);x.closePath();x.clip();x.drawImage(env,-300,-190);x.restore()}else x.drawImage(env,-300,-190);
   if(op<=.5){x.save();x.translate(0,-190);x.scale(1,Math.max(.001,ang));x.drawImage(flap,-300,0);x.restore();
    const beat=1+.08*Math.sin(now/220);x.save();x.translate(0,38);x.scale(beat,beat);x.fillStyle='#a5122f';x.shadowColor='#ff3b64';x.shadowBlur=30;x.beginPath();x.arc(0,0,40,0,TAU);x.fill();x.fillStyle='#ffd9e0';x.textAlign='center';x.textBaseline='middle';x.font='44px Georgia';x.fillText('♥',0,3);x.restore()}
